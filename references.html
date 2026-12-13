@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>REFERENSI: NUSASCOPE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0A2240;
+      --navy-soft: #163C6E;
+      --red: #D91E2A;
+      --red-soft: rgba(217, 30, 42, 0.09);
+      --bg: #F3F6FA;
+      --card: #FFFFFF;
+      --text: #0A2240;
+      --muted: #475569;
+      --border: #DCE4EE;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: radial-gradient(circle at top, #FFFFFF 0%, var(--bg) 100%);
+      color: var(--text);
+      min-height: 100dvh;
+      padding: 28px 18px 48px;
+      line-height: 1.55;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .header {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 24px;
+      padding: 24px 24px 22px;
+      box-shadow: 0 14px 36px rgba(10, 34, 64, 0.08);
+      margin-bottom: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .header::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 5px;
+      background: linear-gradient(90deg, var(--navy), var(--red));
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--red-soft);
+      color: var(--red);
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .brand-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: 0.02em;
+      color: var(--navy);
+    }
+
+    .brand-title span {
+      color: var(--red);
+    }
+
+    .subtitle {
+      margin-top: 6px;
+      font-size: 14.5px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .ref-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .ref-card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 18px 20px;
+      box-shadow: 0 8px 24px rgba(10, 34, 64, 0.05);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .ref-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--navy-soft);
+    }
+
+    .ref-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .ref-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 30px;
+      height: 30px;
+      padding: 0 10px;
+      border-radius: 999px;
+      background: var(--navy);
+      color: #FFFFFF;
+      font-size: 12.5px;
+      font-weight: 800;
+    }
+
+    .ref-topic {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--red);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .citation {
+      font-size: 14px;
+      color: var(--text);
+      font-weight: 600;
+      word-break: break-word;
+    }
+
+    .link-btn {
+      align-self: flex-start;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      background: var(--navy);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 9px 16px;
+      border-radius: 12px;
+      transition: background 0.2s ease;
+    }
+
+    .link-btn:hover {
+      background: var(--red);
+    }
+
+    .footer-note {
+      margin-top: 22px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1 class="brand-title">NUSAS<span>C</span>OPE</h1>
+      <p class="subtitle">Berikut adalah daftar 5 sumber referensi utama yang kami gunakan untuk penelitian kami.</p>
+    </header>
+
+    <section class="ref-list">
+      <article class="ref-card">
+        <div class="ref-top">
+          <span class="ref-num">01</span>
+          <span class="ref-topic">Literasi Digital &amp; TikTok</span>
+        </div>
+        <p class="citation">Malo, B. M. (2025). Evaluasi kemampuan literasi digital siswa SMP Kristen Citra Bangsa Kupang dalam membedakan informasi faktual dan hoaks di media sosial TikTok. <em>Pendas: Jurnal Ilmiah Pendidikan Dasar</em>, 10(4). https://doi.org/10.23969/jp.v10i04.35832.</p>
+        <a class="link-btn" href="https://www.journal.unpas.ac.id/index.php/pendas/article/view/35832" target="_blank" rel="noopener noreferrer">Buka Referensi ↗</a>
+      </article>
+
+      <article class="ref-card">
+        <div class="ref-top">
+          <span class="ref-num">02</span>
+          <span class="ref-topic">Media &amp; Information Literacy</span>
+        </div>
+        <p class="citation">UNESCO. (2026, June 26). Media and information literacy (MIL). https://www.unesco.org/en/amiunesco.</p>
+        <a class="link-btn" href="https://www.unesco.org/en/ami" target="_blank" rel="noopener noreferrer">Buka Referensi ↗</a>
+      </article>
+
+      <article class="ref-card">
+        <div class="ref-top">
+          <span class="ref-num">03</span>
+          <span class="ref-topic">Pelaksanaan Literasi Digital Siswa</span>
+        </div>
+        <p class="citation">Hendaryan, R., Hidayat, T., &amp; Herliani, S. (2022). Pelaksanaan literasi digital dalam meningkatkan kemampuan literasi siswa. <em>Literasi: Jurnal Bahasa dan Sastra Indonesia serta Pembelajarannya</em>, 6(1). https://doi.org/10.25157/literasi.v6i1.7218</p>
+        <a class="link-btn" href="https://doi.org/10.25157/literasi.v6i1.7218" target="_blank" rel="noopener noreferrer">Buka Referensi ↗</a>
+      </article>
+
+      <article class="ref-card">
+        <div class="ref-top">
+          <span class="ref-num">04</span>
+          <span class="ref-topic">GIS &amp; Analisis Spasial</span>
+        </div>
+        <p class="citation">Ramadhani, T. S., Bakri, Z., &amp; Khairani, M. (2025). Pengaruh penggunaan GIS terhadap kemampuan analisis spasial siswa SMA di Payakumbuh. <em>Jurnal Educazione: Jurnal Pendidikan, Pembelajaran dan Bimbingan dan Konseling</em>, 13(2), 197–207. https://doi.org/10.56013/edu.v13i2.4877</p>
+        <a class="link-btn" href="https://doi.org/10.56013/edu.v13i2.4877" target="_blank" rel="noopener noreferrer">Buka Referensi ↗</a>
+      </article>
+
+      <article class="ref-card">
+        <div class="ref-top">
+          <span class="ref-num">05</span>
+          <span class="ref-topic">Indonesia Emas 2045</span>
+        </div>
+        <p class="citation">Susandi, A., Amelia, D. J., Huda, M. M., MZ, A. F. S. A., &amp; Khasanah, L. A. I. U. (2025). Relevansi Kurikulum Merdeka berbasis literasi digital menuju Generasi Indonesia Emas 2045. <em>Journal of Nusantara Education</em>, 4(2), 109–119. https://doi.org/10.57176/jn.v4i2.148</p>
+        <a class="link-btn" href="https://doi.org/10.57176/jn.v4i2.148" target="_blank" rel="noopener noreferrer">Buka Referensi ↗</a>
+      </article>
+    </section>
+
+    <p class="footer-note">NUSASCOPE • Interactive Spatial &amp; Current Issues Platform</p>
+  </main>
+</body>
+</html>
